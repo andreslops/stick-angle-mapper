@@ -73,7 +73,7 @@ Settings changes made from the UI go through `ui\settings_view`, which updates t
 
 ### Fixed-angle actions
 
-Defaults are `Q` for `23°` and `E` for `45°`. `0°` is right, `90°` up, `180°` left and `270°` down. Output is full stick. If both actions are held, the most recently pressed one wins.
+Defaults are `Q` for `245°` and `E` for `295°`. `0°` is right, `90°` up, `180°` left and `270°` down. Output is full stick. If both actions are held, the most recently pressed one wins.
 
 ### Mouse free look
 
