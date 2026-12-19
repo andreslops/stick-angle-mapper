@@ -6,8 +6,8 @@
 
 static const Settings DEFAULT_SETTINGS = {
     .macros = {
-        { .vk = 'Q', .angle_deg = 23.0 },
-        { .vk = 'E', .angle_deg = 45.0 },
+        { .vk = 'Q', .angle_deg = 245.0 },
+        { .vk = 'E', .angle_deg = 295.0 },
     },
     .mouse = {
         .sensitivity_x = SENSITIVITY_DEFAULT,
