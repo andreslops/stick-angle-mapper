@@ -1,0 +1,13 @@
+# Build output, including the personal stick_angle_mapper.ini saved beside the EXE
+build/
+
+# Third-party binary, supplied locally (see README)
+third_party/*.dll
+
+# Old versions kept on disk only
+archive/
+
+*.exe
+*.dll
+*.o
+*.obj
